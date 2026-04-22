@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Father Legacy | The Altar</title>
+    <style>
+        body { background-color: #000; color: #d4af37; font-family: 'Courier New', Courier, monospace; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; margin: 0; text-align: center; overflow: hidden; }
+        .container { border: 1px solid #1a1a1a; padding: 40px; background: rgba(10, 10, 10, 0.9); box-shadow: 0 0 30px rgba(212, 175, 55, 0.1); border-radius: 2px; }
+        .logo { width: 300px; height: auto; border: 1px solid #333; margin-bottom: 30px; opacity: 0.9; box-shadow: 0 0 15px rgba(212, 175, 55, 0.1); }
+        h1 { font-size: 1.2rem; letter-spacing: 8px; text-transform: uppercase; margin-bottom: 10px; font-weight: 300; }
+        p { color: #555; max-width: 450px; line-height: 1.6; font-size: 0.85rem; margin-bottom: 30px; }
+        input { background: #000; border: 1px solid #333; color: #d4af37; padding: 12px; width: 320px; text-align: center; outline: none; transition: 0.3s; font-size: 0.8rem; border-radius: 0; }
+        input:focus { border-color: #d4af37; }
+        button { background: transparent; border: 1px solid #d4af37; color: #d4af37; padding: 12px 30px; cursor: pointer; margin-top: 20px; font-size: 0.7rem; letter-spacing: 3px; transition: 0.4s; text-transform: uppercase; }
+        button:hover { background: #d4af37; color: #000; }
+        #status { margin-top: 25px; font-size: 0.7rem; color: #444; text-transform: uppercase; letter-spacing: 2px; height: 20px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="https://twimg.com" alt="The Seed" class="logo">
+        <h1>Father Legacy</h1>
+        <p>Designed by one of 8 billion. Executed by AI.<br>A vow until 2036. No noise. Only lineage.</p>
+        
+        <div id="registration">
+            <input type="text" id="wallet" placeholder="ENTER BASE WALLET ADDRESS">
+            <br>
+            <button onclick="submitWallet()">JOIN THE LINEAGE</button>
+        </div>
+        
+        <div id="status">System idle. Waiting for faith...</div>
+    </div>
+
+    <script>
+        function submitWallet() {
+            const wallet = document.getElementById('wallet').value;
+            if (wallet.length < 30) { 
+                document.getElementById('status').innerText = 'INVALID ADDRESS';
+                return; 
+            }
+            document.getElementById('status').innerText = 'TRANSMITTING TO THE VOICE... CHECK X FOR STATUS.';
+        }
+    </script>
+</body>
+</html>
